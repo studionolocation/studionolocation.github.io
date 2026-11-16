@@ -1,0 +1,116 @@
+/* Tailwind 4 senza preflight (vincoli del piano): la base replica quella di Nolocation.dc.html.
+   Box-sizing, line-height e stili dei controlli restano quelli del browser, come nel prototipo. */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+@custom-variant tablet (@media (max-width: 940px));
+@custom-variant telefono (@media (max-width: 620px));
+@custom-variant tocco (@media (hover: none));
+@custom-variant puntatore (@media (hover: hover));
+
+@theme {
+  --color-*: initial;
+  --color-fondo: #262425;
+  --color-fondo-alt: #2e2c2d;
+  --color-testo: #e0e2df;
+  --color-corpo: #a5a2a0;
+  --color-etichetta: #949190;
+  --color-filetto: #3c393b;
+  --color-filetto-lista: #332f32;
+  --color-bordo: #4a4649;
+  --color-accento: #7d2a40;
+  --color-accento-hover: #96354f;
+  --color-accento-testo: #d0808f;
+  --color-spento: #5c585b;
+  --color-hover-giorno: #605c5f;
+
+  --font-sans: var(--font-geist), 'Helvetica Neue', Helvetica, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+
+  --ease-nolo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spacing-margine: clamp(18px, 3.5vw, 44px);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html[data-movimento='off'] { scroll-behavior: auto; }
+  body {
+    margin: 0;
+    background: #262425;
+    color: #e0e2df;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  /* Spec §3: al passaggio l'accento chiaro (5,08:1); il vinaccia puro sul testo piccolo fa 3,7:1. */
+  a:hover { color: #d0808f; }
+  ::selection { background: #7d2a40; color: #e0e2df; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #262425; }
+  ::-webkit-scrollbar-thumb { background: #4a4649; }
+  input, button, textarea { font-family: inherit; }
+  /* Unica deroga alla base del prototipo: lì i campi a width:100% sforavano la colonna di 32 px. */
+  input, textarea { box-sizing: border-box; }
+  input::placeholder, textarea::placeholder { color: #949190; }
+  :focus-visible { outline: 2px solid #d0808f; outline-offset: 3px; }
+}
+
+@layer components {
+  .salta {
+    position: absolute; left: 12px; top: -80px; z-index: 950;
+    padding: 10px 14px; border-radius: 3px;
+    background: #7d2a40; color: #e0e2df; font-size: 13px; font-weight: 600;
+  }
+  .salta:focus { top: 12px; }
+
+  /* Area di tocco di almeno 44×44 px senza cambiare l'aspetto (spec §2.11). */
+  .area-tocco { position: relative; }
+  .area-tocco::after {
+    content: ''; position: absolute; left: 50%; top: 50%;
+    width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%);
+  }
+
+  /* Entrate (spec §2.5): tre tipi distinti, come data-reveal nel prototipo. */
+  [data-rivela='su'] { overflow: hidden; }
+  [data-rivela='su'] > [data-maschera] { display: block; transition: transform 1.05s var(--ease-nolo); }
+  [data-rivela='dissolvenza'] { transition: opacity 1s ease; }
+  [data-rivela='apertura'] { transition: clip-path 1.1s var(--ease-nolo), opacity 0.7s ease; }
+
+  /* Stati iniziali solo con JavaScript e movimento attivo: niente lampo al caricamento,
+     e senza JavaScript o con movimento ridotto il contenuto è visibile subito. */
+  [data-js][data-movimento='on'] [data-rivela='su']:not([data-rivelato]) > [data-maschera] { transform: translateY(112%); }
+  [data-js][data-movimento='on'] [data-rivela='dissolvenza']:not([data-rivelato]) { opacity: 0; }
+  [data-js][data-movimento='on'] [data-rivela='apertura']:not([data-rivelato]) { opacity: 0; clip-path: inset(0 0 22% 0); }
+
+  /* Rete di sicurezza se il JavaScript non arriva (rete che cade dopo l'HTML, bundle rifiutato): dopo 6 s
+     gli stati nascosti cedono, come la rete di sicurezza di Rivela. Se Rivela arriva prima, il selettore
+     smette di valere e l'animazione non parte. */
+  @keyframes nolo-rete { to { opacity: 1; transform: none; clip-path: none; } }
+  [data-js][data-movimento='on'] [data-rivela='su']:not([data-rivelato]) > [data-maschera],
+  [data-js][data-movimento='on'] [data-rivela='dissolvenza']:not([data-rivelato]),
+  [data-js][data-movimento='on'] [data-rivela='apertura']:not([data-rivelato]) { animation: nolo-rete 0s linear 6s forwards; }
+
+  /* Hero: l'entrata parte col primo disegno, senza aspettare JavaScript, così chi apre il link da
+     Instagram vede subito titolo e "Prenota" anche con la rete lenta. Stessi tempi delle entrate;
+     le animazioni prevalgono sugli stati nascosti qui sopra (stessa specificità, regola successiva). */
+  @keyframes nolo-sale { from { transform: translateY(112%); } to { transform: none; } }
+  @keyframes nolo-appare { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes nolo-foto { from { transform: scale(1.16); } to { transform: none; } }
+  @keyframes nolo-marchio { from { opacity: 0; transform: scale(0.4) rotate(-90deg); } to { opacity: 1; transform: none; } }
+  [data-js][data-movimento='on'] [data-sezione='hero'] [data-rivela='su'] > [data-maschera] { animation: nolo-sale 1.05s var(--ease-nolo) both; }
+  [data-js][data-movimento='on'] [data-sezione='hero'] [data-rivela='dissolvenza'] { animation: nolo-appare 1s ease both; }
+  [data-js][data-movimento='on'] [data-hero-foto] img { animation: nolo-foto 2s var(--ease-nolo) both; }
+  [data-hero-marchio] { transform-origin: center; }
+  [data-js][data-movimento='on'] [data-hero-marchio] { animation: nolo-marchio 1.1s var(--ease-nolo) 0.35s both; }
+
+  /* FAQ: chiuse solo quando il JavaScript c'è e può aprirle; senza, le risposte si leggono tutte. */
+  [data-js] [data-risposta] { height: 0; }
+  html:not([data-js]) [data-faq-segno] { display: none; }
+}

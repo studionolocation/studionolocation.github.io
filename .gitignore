@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+out-e2e/
+coverage/
+playwright-report/
+test-results/
+.lighthouseci/
+.env*
+!.env.example
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.superpowers/

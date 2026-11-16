@@ -1,0 +1,314 @@
+{
+  "versione": 1,
+  "immagini": {
+    "studio/02": {
+      "hash": "880877df894a987b",
+      "larghezza": 1792,
+      "altezza": 2400,
+      "larghezze": [
+        640,
+        1080,
+        1600,
+        1792
+      ],
+      "formati": [
+        "avif",
+        "webp"
+      ]
+    },
+    "studio/05": {
+      "hash": "27c1a7b87480b3c1",
+      "larghezza": 1792,
+      "altezza": 2400,
+      "larghezze": [
+        640,
+        1080,
+        1600,
+        1792
+      ],
+      "formati": [
+        "avif",
+        "webp"
+      ]
+    },
+    "studio/06": {
+      "hash": "08aaaf8a08df70ca",
+      "larghezza": 2400,
+      "altezza": 1792,
+      "larghezze": [
+        640,
+        1080,
+        1600,
+        2400
+      ],
+      "formati": [
+        "avif",
+        "webp"
+      ]
+    },
+    "studio/07": {
+      "hash": "5ceba35f7b08ad0b",
+      "larghezza": 2400,
+      "altezza": 1792,
+      "larghezze": [
+        640,
+        1080,
+        1600,
+        2400
+      ],
+      "formati": [
+        "avif",
+        "webp"
+      ]
+    },
+    "studio/08": {
+      "hash": "50cb4cecf0e92188",
+      "larghezza": 2400,
+      "altezza": 1792,
+      "larghezze": [
+        640,
+        1080,
+        1600,
+        2400
+      ],
+      "formati": [
+        "avif",
+        "webp"
+      ]
+    },
+    "studio/09": {
+      "hash": "a1cfbcc8270b8501",
+      "larghezza": 2400,
+      "altezza": 1792,
+      "larghezze": [
+        640,
+        1080,
+        1600,
+        2400
+      ],
+      "formati": [
+        "avif",
+        "webp"
+      ]
+    },
+    "studio/10": {
+      "hash": "f0a329a07e63a201",
+      "larghezza": 2400,
+      "altezza": 1792,
+      "larghezze": [
+        640,
+        1080,
+        1600,
+        2400
+      ],
+      "formati": [
+        "avif",
+        "webp"
+      ]
+    },
+    "gear/1273": {
+      "hash": "ea9aa55ac454b77a",
+      "larghezza": 1148,
+      "altezza": 308,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/a7x": {
+      "hash": "8edbdb3aac9ee20a",
+      "larghezza": 522,
+      "altezza": 668,
+      "larghezze": [
+        480,
+        522
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/akg": {
+      "hash": "acbe57b0a15d22d5",
+      "larghezza": 250,
+      "altezza": 764,
+      "larghezze": [
+        250
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/apollo": {
+      "hash": "9f269fe0018ee560",
+      "larghezza": 1172,
+      "altezza": 792,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/at3030": {
+      "hash": "3be0865e2691e36f",
+      "larghezza": 326,
+      "altezza": 892,
+      "larghezze": [
+        326
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/c2": {
+      "hash": "29472b84e0d119d7",
+      "larghezza": 388,
+      "altezza": 828,
+      "larghezze": [
+        388
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/dbx": {
+      "hash": "f9549711d0566338",
+      "larghezza": 1218,
+      "altezza": 300,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/focusrite": {
+      "hash": "a761f09b2888aea4",
+      "larghezza": 1096,
+      "altezza": 442,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/klark": {
+      "hash": "024b37be8922bb02",
+      "larghezza": 952,
+      "altezza": 378,
+      "larghezze": [
+        480,
+        952
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/motu828": {
+      "hash": "5d9632484c924c73",
+      "larghezza": 1108,
+      "altezza": 466,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/mxl": {
+      "hash": "c345a899cc2c1d43",
+      "larghezza": 630,
+      "altezza": 1049,
+      "larghezze": [
+        480,
+        630
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/stc2x": {
+      "hash": "47b3e1ae41f4554f",
+      "larghezza": 300,
+      "altezza": 892,
+      "larghezze": [
+        300
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/stereocomp": {
+      "hash": "28502adefb0fb2f8",
+      "larghezza": 1150,
+      "altezza": 312,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/tc02": {
+      "hash": "362d382f3a587569",
+      "larghezza": 1050,
+      "altezza": 192,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/ultragain": {
+      "hash": "8db89b34b6e34717",
+      "larghezza": 1074,
+      "altezza": 346,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/wa76": {
+      "hash": "b87b09aead7643a2",
+      "larghezza": 1270,
+      "altezza": 432,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    },
+    "gear/yamaha": {
+      "hash": "c12af74cae856392",
+      "larghezza": 1122,
+      "altezza": 338,
+      "larghezze": [
+        480,
+        960
+      ],
+      "formati": [
+        "webp"
+      ]
+    }
+  },
+  "derivate": {
+    "og": "639bebca2379a37b",
+    "apple-icon": "887902f4cfa70558"
+  }
+}

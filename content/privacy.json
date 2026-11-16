@@ -1,0 +1,95 @@
+{
+  "titolo": { "it": "Informativa privacy", "en": "Privacy policy" },
+  "avviso": {
+    "it": "Bozza da completare e far verificare prima della pubblicazione. Le parti tra parentesi quadre vanno fornite dallo studio.",
+    "en": "Draft to be completed and reviewed before publication. The parts in square brackets must be provided by the studio."
+  },
+  "aggiornamento": { "it": "Ultimo aggiornamento: [DA COMPLETARE]", "en": "Last updated: [TO BE COMPLETED]" },
+  "sezioni": [
+    {
+      "titolo": { "it": "Chi tratta i tuoi dati", "en": "Who handles your data" },
+      "paragrafi": [
+        {
+          "it": "Il titolare del trattamento è [DA COMPLETARE: nome e cognome o denominazione, indirizzo]. Per qualsiasi domanda scrivi a studionolocation@gmail.com.",
+          "en": "The data controller is [TO BE COMPLETED: full name or business name, address]. For any question write to studionolocation@gmail.com."
+        }
+      ]
+    },
+    {
+      "titolo": { "it": "Quali dati e perché", "en": "Which data and why" },
+      "paragrafi": [
+        {
+          "it": "Quando chiedi un appuntamento raccogliamo nome, numero WhatsApp, data e ora che scegli e, se li scrivi, email, servizio e note. Li usiamo solo per rispondere alla richiesta e organizzare la sessione.",
+          "en": "When you request an appointment we collect your name, WhatsApp number, the date and time you choose and, if you add them, your email, service and notes. We use them only to answer your request and arrange the session."
+        },
+        {
+          "it": "La base giuridica è l'esecuzione di misure precontrattuali adottate su tua richiesta (art. 6, par. 1, lett. b del GDPR). Non usiamo i dati per marketing e non li vendiamo.",
+          "en": "The legal basis is taking steps at your request before entering into an agreement (Article 6(1)(b) GDPR). We do not use the data for marketing and we do not sell it."
+        }
+      ]
+    },
+    {
+      "titolo": { "it": "Come arrivano i dati", "en": "How the data reaches us" },
+      "paragrafi": [
+        {
+          "it": "Il modulo prepara un messaggio che invii tu da WhatsApp o dalla tua posta: il sito non salva nulla. WhatsApp è gestito da WhatsApp Ireland Limited e applica la propria informativa.",
+          "en": "The form prepares a message that you send yourself from WhatsApp or your email: the site stores nothing. WhatsApp is run by WhatsApp Ireland Limited and applies its own privacy policy."
+        },
+        {
+          "it": "[DA COMPLETARE quando le richieste passeranno dal gestionale Spaziora: indicarlo come responsabile del trattamento.]",
+          "en": "[TO BE COMPLETED when requests go through the Spaziora booking system: name it as data processor.]"
+        }
+      ]
+    },
+    {
+      "titolo": { "it": "Per quanto tempo", "en": "How long" },
+      "paragrafi": [
+        {
+          "it": "Conserviamo i dati per il tempo necessario a gestire la richiesta e poi li cancelliamo, salvo che nasca un rapporto di lavoro. [DA COMPLETARE: termine esatto.]",
+          "en": "We keep the data for as long as it takes to handle the request and then delete it, unless a working relationship follows. [TO BE COMPLETED: exact period.]"
+        }
+      ]
+    },
+    {
+      "titolo": { "it": "Spotify e Google Maps", "en": "Spotify and Google Maps" },
+      "paragrafi": [
+        {
+          "it": "I player di Spotify e la mappa di Google si caricano solo se li attivi con un clic. Da quel momento Spotify e Google possono ricevere il tuo indirizzo IP e impostare cookie propri, secondo le loro informative.",
+          "en": "The Spotify players and the Google map load only if you turn them on with a click. From then on Spotify and Google may receive your IP address and set their own cookies, under their own policies."
+        },
+        {
+          "it": "Il sito non imposta cookie. La tua scelta resta salvata solo nel tuo browser e la revochi quando vuoi qui sotto, in «Le tue scelte».",
+          "en": "The site does not set cookies. Your choice is saved only in your browser, and you can withdraw it at any time below, under “Your choices”."
+        }
+      ]
+    },
+    {
+      "titolo": { "it": "Hosting", "en": "Hosting" },
+      "paragrafi": [
+        {
+          "it": "Il fornitore che ospita il sito ([DA COMPLETARE]) registra dati tecnici come indirizzo IP e tipo di browser, per la sicurezza del servizio.",
+          "en": "The provider hosting the site ([TO BE COMPLETED]) logs technical data such as IP address and browser type, for the security of the service."
+        }
+      ]
+    },
+    {
+      "titolo": { "it": "I tuoi diritti", "en": "Your rights" },
+      "paragrafi": [
+        {
+          "it": "Puoi chiedere di vedere, correggere o cancellare i tuoi dati, limitarne l'uso od opporti, scrivendo a studionolocation@gmail.com. Puoi anche rivolgerti al Garante per la protezione dei dati personali.",
+          "en": "You can ask to see, correct or delete your data, restrict its use or object, by writing to studionolocation@gmail.com. You can also contact the Italian data protection authority (Garante per la protezione dei dati personali)."
+        }
+      ]
+    }
+  ],
+  "consensi": {
+    "titolo": { "it": "Le tue scelte", "en": "Your choices" },
+    "testo": { "it": "Cosa hai attivato in questo browser. Disattivandolo, al posto del player e della mappa tornano le anteprime.", "en": "What you have turned on in this browser. Turn it off and the previews come back instead of the player and the map." },
+    "spotify": { "it": "Player di Spotify", "en": "Spotify players" },
+    "google": { "it": "Mappa di Google", "en": "Google map" },
+    "attivo": { "it": "attivo", "en": "on" },
+    "spento": { "it": "non attivo", "en": "off" },
+    "disattiva": { "it": "Disattiva", "en": "Turn off" }
+  },
+  "torna": { "it": "Torna al sito", "en": "Back to the site" }
+}

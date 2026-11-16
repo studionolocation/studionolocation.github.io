@@ -1,0 +1,61 @@
+# Pubblica il sito su GitHub Pages a ogni push su main.
+# Il sito deve stare alla radice dell'indirizzo (repository <account>.github.io o dominio proprio):
+# il codice usa percorsi assoluti e non ha basePath.
+# Le variabili NEXT_PUBLIC_* sono pubbliche: vanno in Settings → Secrets and variables → Actions → Variables.
+name: Pubblica su GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+
+      - name: Build statica
+        run: npm run build
+        env:
+          NEXT_PUBLIC_PRENOTAZIONI: ${{ vars.NEXT_PUBLIC_PRENOTAZIONI || 'whatsapp' }}
+          NEXT_PUBLIC_SITO_URL: ${{ vars.NEXT_PUBLIC_SITO_URL }}
+          NEXT_PUBLIC_WHATSAPP: ${{ vars.NEXT_PUBLIC_WHATSAPP }}
+          NEXT_PUBLIC_SPAZIORA_URL: ${{ vars.NEXT_PUBLIC_SPAZIORA_URL }}
+          NEXT_PUBLIC_SPAZIORA_STUDIO: ${{ vars.NEXT_PUBLIC_SPAZIORA_STUDIO }}
+
+      # Niente static_site_generator: aggiungerebbe un basePath che il sito non gestisce.
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

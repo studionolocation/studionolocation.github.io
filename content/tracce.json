@@ -1,0 +1,6 @@
+[
+  { "titolo": { "it": "Sessione 01", "en": "Session 01" }, "categoria": "Mix & Master", "durata": 192, "seme": 7 },
+  { "titolo": { "it": "Sessione 02", "en": "Session 02" }, "categoria": "Master", "durata": 168, "seme": 23 },
+  { "titolo": { "it": "Sessione 03", "en": "Session 03" }, "categoria": { "it": "Produzione", "en": "Production" }, "durata": 221, "seme": 41 },
+  { "titolo": { "it": "Sessione 04", "en": "Session 04" }, "categoria": { "it": "Registrazione", "en": "Recording" }, "durata": 245, "seme": 59 }
+]

@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "titolo": { "it": "Nolocation Studio · Studio di registrazione a Milano", "en": "Nolocation Studio · Recording studio in Milan" },
+    "descrizione": {
+      "it": "Studio di registrazione a Milano. Sala regia e cabina voce, registrazione, mix e master. Si lavora su appuntamento.",
+      "en": "Recording studio in Milan. Control room and vocal booth, recording, mixing and mastering. By appointment only."
+    }
+  },
+  "salta": { "it": "Vai al contenuto", "en": "Skip to content" },
+  "testata": {
+    "marchio": "Nolocation",
+    "menu": [
+      { "href": "#studio", "testo": "Studio" },
+      { "href": "#servizi", "testo": { "it": "Servizi", "en": "Services" } },
+      { "href": "#hardware", "testo": { "it": "Hardware", "en": "Gear" } },
+      { "href": "#suono", "testo": { "it": "Suono", "en": "Sound" } },
+      { "href": "#faq", "testo": "FAQ" }
+    ],
+    "etichettaMenu": { "it": "Sezioni del sito", "en": "Site sections" },
+    "prenota": { "it": "Prenota", "en": "Book" },
+    "etichettaLingua": { "it": "Lingua", "en": "Language" }
+  },
+  "hero": {
+    "riga1": "NO",
+    "riga2": "LOCATION",
+    "foto": "studio/08",
+    "alt": { "it": "Banco regia Nolocation", "en": "Nolocation control room desk" },
+    "testo": {
+      "it": "Studio di registrazione a Milano. Sala regia e cabina voce, registrazione, mix e master. Si lavora su appuntamento.",
+      "en": "Recording studio in Milan. Control room and vocal booth, recording, mixing and mastering. By appointment only."
+    },
+    "prenota": { "it": "Prenota una sessione", "en": "Book a session" },
+    "ascolta": { "it": "Ascolta", "en": "Listen" },
+    "riga": {
+      "it": "Slot dalle 10:00 alle 22:00 — Via Luigi Cislaghi 26, Milano",
+      "en": "Slots from 10:00 to 22:00 — Via Luigi Cislaghi 26, Milan"
+    }
+  },
+  "nastro": { "etichetta": { "it": "Marchi dell'attrezzatura in studio", "en": "Brands of the gear in the studio" } },
+  "sequenza": {
+    "etichettaElenco": { "it": "Lo studio in quattro tempi", "en": "The studio in four steps" },
+    "passi": [
+      {
+        "foto": "studio/10",
+        "alt": { "it": "Studio Nolocation", "en": "Nolocation studio" },
+        "titolo": { "it": "Dove siamo", "en": "Where we are" },
+        "testo": { "it": "Via Luigi Cislaghi 26, Milano. Si entra su appuntamento.", "en": "Via Luigi Cislaghi 26, Milan. Access by appointment." }
+      },
+      {
+        "foto": "studio/06",
+        "alt": { "it": "Banco regia", "en": "Control room desk" },
+        "titolo": { "it": "La regia", "en": "The control room" },
+        "testo": { "it": "Banco, rack di outboard analogico e monitor ADAM A7X.", "en": "Desk, analog outboard rack and ADAM A7X monitors." }
+      },
+      {
+        "foto": "studio/05",
+        "alt": { "it": "Cabina voce", "en": "Vocal booth" },
+        "titolo": { "it": "La cabina", "en": "The booth" },
+        "testo": { "it": "Cabina voce trattata acusticamente. MXL valvolare, AT3030 e STC-2X.", "en": "Acoustically treated vocal booth. MXL tube, AT3030 and STC-2X." }
+      },
+      {
+        "foto": "studio/07",
+        "alt": { "it": "Postazione di lavoro", "en": "Workstation" },
+        "titolo": { "it": "La consegna", "en": "Delivery" },
+        "testo": { "it": "Stem, rough mix e master.", "en": "Stems, rough mix and master." }
+      }
+    ]
+  },
+  "comeLavoriamo": {
+    "frase": {
+      "it": "Lavoriamo su una sessione alla volta. Lo slot che prenoti resta tuo per intero, dall'inizio alla fine.",
+      "en": "We work one session at a time. The slot you book stays yours from start to finish, with no overlap."
+    },
+    "titolo": { "it": "Chi trovi in sala", "en": "Who you'll find in the room" },
+    "paragrafi": [
+      {
+        "it": "In sessione c'è sempre un fonico. Se preferisci lavorare con il tuo, puoi affittare la sala.",
+        "en": "An engineer is always in the session. If you prefer to work with your own, you can rent the room."
+      },
+      {
+        "it": "Ci scrivi e concordiamo insieme data e ora. La conferma poi te la diamo su WhatsApp.",
+        "en": "Write to us and we agree on date and time together. Then we confirm on WhatsApp."
+      }
+    ]
+  },
+  "servizi": {
+    "titolo": { "it": "Cosa facciamo", "en": "What we do" },
+    "voci": [
+      {
+        "titolo": { "it": "Registrazione", "en": "Recording" },
+        "testo": {
+          "it": "Voce, chitarra e take dal vivo. Scelta del microfono, registrazione, comping e tuning in sessione.",
+          "en": "Vocals, guitar and live takes. Mic selection, recording, comping and tuning within the session."
+        },
+        "nota": { "it": "Fonico in sala per tutta la sessione", "en": "Engineer in the room for the whole session" }
+      },
+      {
+        "titolo": "Mix & Master",
+        "testo": {
+          "it": "Mandi le stem e le lavoriamo in studio. Bus voce sull'outboard analogico, master a livello da piattaforma.",
+          "en": "Send us the stems and we work them in the studio. Vocal bus through the analog outboard, master at streaming level."
+        },
+        "nota": { "it": "Stem in WAV a 24 bit", "en": "Send WAV stems at 24 bit" }
+      },
+      {
+        "titolo": { "it": "Produzione", "en": "Production" },
+        "testo": {
+          "it": "Beat su misura, arrangiamento e sound design. Alla consegna ti diamo anche i file di progetto.",
+          "en": "Custom beats, arrangement and sound design. Project files handed over at the end."
+        },
+        "nota": { "it": "Split concordati prima di iniziare", "en": "Splits agreed before we start" }
+      },
+      {
+        "titolo": { "it": "Affitto sala", "en": "Room rental" },
+        "testo": {
+          "it": "Regia e cabina, per mezza giornata o giornata intera. Outboard incluso, con Pro Tools, Logic, Ableton e FL Studio installati.",
+          "en": "Control room and booth, half day or full day. Outboard included, with Pro Tools, Logic, Ableton and FL Studio installed."
+        },
+        "nota": { "it": "Senza personale dello studio in sala", "en": "No studio staff in the room" }
+      }
+    ]
+  },
+  "sale": {
+    "regia": {
+      "foto": "studio/02",
+      "alt": { "it": "Regia", "en": "Control room" },
+      "titolo": { "it": "Regia", "en": "Control room" },
+      "testo": {
+        "it": "Banco, rack di outboard e monitor ADAM A7X. Ci stanno comode tre o quattro persone.",
+        "en": "Desk, outboard rack and ADAM A7X monitors. Room for three or four people."
+      },
+      "dettaglio": "Apollo Twin X · WA76 · Behringer 1273 · Klark Teknik"
+    },
+    "cabina": {
+      "foto": "studio/09",
+      "alt": { "it": "Cabina voce", "en": "Vocal booth" },
+      "titolo": { "it": "Cabina voce", "en": "Vocal booth" },
+      "testo": {
+        "it": "Trattata acusticamente, con leggio, cuffie e luce regolabile.",
+        "en": "Acoustically treated, with a stand, headphones and dimmable light."
+      },
+      "dettaglio": "MXL valvolare · AT3030 · STC-2X"
+    }
+  },
+  "attrezzatura": {
+    "titolo": { "it": "Cosa c'è nel rack", "en": "What's in the rack" },
+    "testo": {
+      "it": "Passa sopra un elemento per vederlo. È l'attrezzatura che usiamo in sessione.",
+      "en": "Hover an item to see it. This is the gear we use in every session."
+    },
+    "testoTocco": {
+      "it": "Tocca un elemento per vederlo. È l'attrezzatura che usiamo in sessione.",
+      "en": "Tap an item to see it. This is the gear we use in every session."
+    },
+    "etichettaFiltri": { "it": "Filtra per categoria", "en": "Filter by category" },
+    "filtri": {
+      "tutto": { "it": "Tutto", "en": "Everything" },
+      "conv": { "it": "Conversione", "en": "Conversion" },
+      "pre": { "it": "Preamp e dinamica", "en": "Preamp and dynamics" },
+      "mic": { "it": "Microfoni", "en": "Microphones" },
+      "mon": "Monitoring"
+    },
+    "postazione": {
+      "it": "Workstation — Apple iMac con Pro Tools, Logic Pro, Ableton Live e FL Studio",
+      "en": "Workstation — Apple iMac with Pro Tools, Logic Pro, Ableton Live and FL Studio"
+    }
+  },
+  "suono": {
+    "titolo": { "it": "Lavori usciti dallo studio", "en": "Work out of the studio" },
+    "nota": {
+      "it": "File audio da collegare. La forma d'onda qui sotto è dimostrativa.",
+      "en": "Audio files still to be connected. The waveform below is a placeholder."
+    },
+    "suggerimento": { "it": "Clicca sulla forma d'onda per spostarti nel brano", "en": "Click the waveform to move through the track" },
+    "suggerimentoTocco": { "it": "Tocca la forma d'onda per spostarti nel brano", "en": "Tap the waveform to move through the track" },
+    "play": { "it": "Riproduci", "en": "Play" },
+    "pausa": { "it": "Metti in pausa", "en": "Pause" },
+    "etichettaOnda": { "it": "Forma d'onda del brano: clicca per spostarti", "en": "Track waveform: click to move through the track" },
+    "etichettaElenco": { "it": "Tracce", "en": "Tracks" }
+  },
+  "ospiti": {
+    "titolo": { "it": "I nostri ospiti", "en": "Our guests" },
+    "testo": {
+      "it": "Sono passati a registrare in studio. I brani sui loro profili non vengono dalle nostre sessioni, quelle le pubblichiamo su Instagram.",
+      "en": "Artists who came to record in the studio. The tracks on their profiles do not come from these sessions: we post those on Instagram."
+    },
+    "carica": { "it": "Carica il player di Spotify", "en": "Load the Spotify player" },
+    "avviso": { "it": "Il player usa i cookie di Spotify.", "en": "The player uses Spotify cookies." },
+    "apri": { "it": "Apri su Spotify ↗\uFE0E", "en": "Open on Spotify ↗\uFE0E" }
+  },
+  "faq": {
+    "titolo": { "it": "Prima di prenotare", "en": "Before you book" },
+    "voci": [
+      {
+        "domanda": { "it": "Come prenoto?", "en": "How do I book?" },
+        "risposta": {
+          "it": "Scegli data e ora qui sul sito e lasci il tuo numero WhatsApp. Ti scriviamo lì per confermare e chiudere i dettagli.",
+          "en": "Pick a date and a time here on the site and leave your WhatsApp number. We message you there to confirm and sort out the details."
+        }
+      },
+      {
+        "domanda": { "it": "Posso venire con il mio fonico?", "en": "Can I come with my own engineer?" },
+        "risposta": {
+          "it": "Sì, è la formula Dry Hire: regia e cabina con tutto l'outboard, senza personale dello studio. In quel caso rispondi anche per le persone che porti con te.",
+          "en": "Yes, that is the Dry Hire formula: control room and booth with all the outboard, no studio staff. In that case you are also responsible for anyone you bring in with you."
+        }
+      },
+      {
+        "domanda": { "it": "Cosa devo portare?", "en": "What do I need to bring?" },
+        "risposta": {
+          "it": "La base in WAV a 24 bit e il testo. Il resto lo trovi in studio.",
+          "en": "The instrumental in WAV at 24 bit and your lyrics. Everything else is in the studio."
+        }
+      },
+      {
+        "domanda": { "it": "Per quanto tempo tenete i file?", "en": "How long do you keep the files?" },
+        "risposta": {
+          "it": "Conserviamo i backup per 30 giorni dalla fine del lavoro. Oltre quel termine, salvo accordi scritti, non garantiamo di avere ancora i file.",
+          "en": "We keep backups for 30 days after the work is finished. Beyond that, unless agreed in writing, we cannot guarantee the files are still here."
+        }
+      },
+      {
+        "domanda": { "it": "Posso venire a vedere lo studio prima?", "en": "Can I come and see the studio first?" },
+        "risposta": {
+          "it": "Sì. Scrivici su Instagram e ci mettiamo d'accordo per farti vedere le sale, senza impegno.",
+          "en": "Yes. Write to us on Instagram and we will arrange a time to show you the rooms, with no commitment."
+        }
+      },
+      {
+        "domanda": { "it": "Si può fumare dentro?", "en": "Can I smoke inside?" },
+        "risposta": {
+          "it": "No, in nessuna forma, sigarette elettroniche e tabacco riscaldato compresi. È l'unica regola che chiude la sessione sul posto.",
+          "en": "No, in any form, e-cigarettes and heated tobacco included. It is the one rule that ends a session on the spot."
+        }
+      }
+    ]
+  },
+  "prenotazione": {
+    "titolo": { "it": "Scegli data e ora", "en": "Pick a date and a time" },
+    "sottotitolo": { "it": "Scegli lo slot e ti ricontattiamo su WhatsApp.", "en": "Choose a slot and we will get back to you on WhatsApp." },
+    "mesePrecedente": { "it": "Mese precedente", "en": "Previous month" },
+    "meseSuccessivo": { "it": "Mese successivo", "en": "Next month" },
+    "settimana": { "it": ["L", "M", "M", "G", "V", "S", "D"], "en": ["M", "T", "W", "T", "F", "S", "S"] },
+    "mesi": {
+      "it": ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"],
+      "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    },
+    "giornoPassato": { "it": "non disponibile", "en": "not available" },
+    "giornoEsaurito": { "it": "orari finiti", "en": "no times left" },
+    "orario": { "it": "Seleziona l'orario", "en": "Pick a time" },
+    "nessunOrario": { "it": "Nessun orario libero in questo giorno.", "en": "No free times on this day." },
+    "riepilogo": { "it": "La tua richiesta", "en": "Your request" },
+    "nessunaData": { "it": "nessuna data", "en": "no date yet" },
+    "campi": {
+      "nome": { "it": "Nome e cognome", "en": "Full name" },
+      "email": { "it": "Email (facoltativa)", "en": "Email (optional)" },
+      "telefono": { "it": "Numero WhatsApp", "en": "WhatsApp number, with country code" },
+      "note": { "it": "Note sul progetto (facoltativo)", "en": "Notes about the project (optional)" }
+    },
+    "etichettaServizi": { "it": "Servizio (facoltativo)", "en": "Service (optional)" },
+    "servizi": [
+      { "valore": "registrazione", "testo": { "it": "Registrazione", "en": "Recording" } },
+      { "valore": "mix_master", "testo": "Mix & Master" },
+      { "valore": "produzione", "testo": { "it": "Produzione", "en": "Production" } },
+      { "valore": "affitto_sala", "testo": { "it": "Affitto sala", "en": "Room rental" } }
+    ],
+    "privacy": {
+      "testo": { "it": "Usiamo i tuoi dati solo per rispondere alla richiesta.", "en": "We only use your details to answer your request." },
+      "link": { "it": "Informativa privacy", "en": "Privacy policy" }
+    },
+    "invia": {
+      "whatsapp": { "it": "Invia su WhatsApp", "en": "Send on WhatsApp" },
+      "altro": { "it": "Invia la richiesta", "en": "Send the request" }
+    },
+    "inInvio": { "it": "Invio in corso…", "en": "Sending…" },
+    "nota": { "it": "Ti scriviamo su WhatsApp per confermare lo slot.", "en": "We message you on WhatsApp to confirm the slot." },
+    "senzaJs": {
+      "it": "Per prenotare da qui serve JavaScript. In alternativa scrivici su Instagram o via email.",
+      "en": "Booking from here needs JavaScript. Alternatively, message us on Instagram or by email."
+    },
+    "errori": {
+      "nome": { "it": "Scrivi nome e cognome.", "en": "Please enter your full name." },
+      "telefono": { "it": "Controlla il numero, per esempio +39 333 123 4567.", "en": "Check the number, for example +39 333 123 4567." },
+      "email": { "it": "L'email non sembra valida.", "en": "That email doesn't look right." },
+      "slotOccupato": { "it": "Quell'orario non è più libero: scegline un altro.", "en": "That time is no longer free: please pick another one." },
+      "troppe": {
+        "it": "Troppe richieste in poco tempo. Riprova tra qualche minuto o scrivici su Instagram.",
+        "en": "Too many requests in a short time. Try again in a few minutes or message us on Instagram."
+      },
+      "rete": { "it": "Non riusciamo a inviare la richiesta. Scrivici su Instagram o via email.", "en": "We couldn't send your request. Message us on Instagram or by email." },
+      "dati": { "it": "Qualche dato non torna: controlla il modulo e riprova.", "en": "Something in the form is not right: please check it and try again." }
+    },
+    "esito": {
+      "whatsapp": {
+        "titolo": { "it": "Si è aperto WhatsApp", "en": "WhatsApp is open" },
+        "testo": {
+          "it": "La richiesta è già scritta: premi invio nella chat. Se WhatsApp non si è aperto, usa uno di questi contatti.",
+          "en": "Your request is already written: just press send in the chat. If WhatsApp did not open, use one of these contacts."
+        }
+      },
+      "email": {
+        "titolo": { "it": "Si è aperta la tua app di posta", "en": "Your email app is open" },
+        "testo": {
+          "it": "La richiesta è già scritta: premi invio. Se la posta non si è aperta, usa uno di questi contatti.",
+          "en": "Your request is already written: just press send. If your email app did not open, use one of these contacts."
+        }
+      },
+      "inviata": {
+        "titolo": { "it": "Richiesta inviata", "en": "Request sent" },
+        "testo": { "it": "Ti scriviamo su WhatsApp per confermare lo slot.", "en": "We message you on WhatsApp to confirm the slot." }
+      },
+      "simulata": {
+        "titolo": { "it": "Richiesta inviata (simulazione)", "en": "Request sent (simulation)" },
+        "testo": { "it": "Modalità di prova: nessun messaggio è partito.", "en": "Test mode: no message was sent." }
+      }
+    },
+    "azioni": {
+      "whatsapp": { "it": "Apri WhatsApp", "en": "Open WhatsApp" },
+      "instagram": { "it": "Scrivici su Instagram", "en": "Message us on Instagram" },
+      "email": { "it": "Scrivici via email", "en": "Email us" },
+      "copia": { "it": "Copia il testo", "en": "Copy the text" },
+      "copiato": { "it": "Testo copiato", "en": "Text copied" },
+      "nuova": { "it": "Nuova richiesta", "en": "New request" }
+    },
+    "messaggio": {
+      "saluto": { "it": "Ciao, vorrei prenotare una sessione.", "en": "Hi, I'd like to book a session." },
+      "oggetto": { "it": "Richiesta appuntamento", "en": "Appointment request" },
+      "richiamo": { "it": "Ricontattatemi su WhatsApp a questo numero.", "en": "Please get back to me on WhatsApp at this number." },
+      "chiusura": { "it": "Grazie.", "en": "Thanks." },
+      "etichette": {
+        "data": { "it": "Data", "en": "Date" },
+        "ora": { "it": "Ora", "en": "Time" },
+        "servizio": { "it": "Servizio", "en": "Service" },
+        "nome": { "it": "Nome", "en": "Name" },
+        "telefono": { "it": "Numero", "en": "Number" },
+        "email": { "it": "Email", "en": "Email" },
+        "note": { "it": "Note", "en": "Notes" }
+      }
+    }
+  },
+  "contatti": {
+    "titolo": { "it": "Scrivici", "en": "Get in touch" },
+    "testo": { "it": "Per la disponibilità scrivici. Su Instagram siamo più veloci.", "en": "For availability just write to us. Instagram is the fastest way to reach us." },
+    "instagram": "Instagram",
+    "mappa": {
+      "mostra": { "it": "Mostra la mappa", "en": "Show the map" },
+      "apri": { "it": "Apri in Google Maps ↗\uFE0E", "en": "Open in Google Maps ↗\uFE0E" },
+      "avviso": { "it": "La mappa usa i cookie di Google.", "en": "The map uses Google cookies." },
+      "titoloIframe": { "it": "Mappa di Nolocation Studio", "en": "Map of Nolocation Studio" },
+      "indirizzo": { "it": "Via Luigi Cislaghi 26, Milano", "en": "Via Luigi Cislaghi 26, Milan" }
+    }
+  },
+  "piede": {
+    "copyright": "Nolocation, Milano",
+    "privacy": "Privacy",
+    "appuntamento": { "it": "Studio su appuntamento", "en": "Studio open by appointment" }
+  },
+  "nonTrovata": {
+    "titolo": { "it": "Pagina non trovata", "en": "Page not found" },
+    "testo": { "it": "L'indirizzo che hai aperto non esiste o è stato spostato.", "en": "The address you opened does not exist or has moved." },
+    "torna": { "it": "Torna al sito", "en": "Back to the site" }
+  }
+}

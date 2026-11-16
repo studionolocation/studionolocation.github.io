@@ -1,0 +1,18 @@
+{
+  "nome": "Nolocation Studio",
+  "indirizzo": { "via": "Via Luigi Cislaghi 26", "citta": "Milano", "paese": "IT" },
+  "email": "studionolocation@gmail.com",
+  "instagram": { "utente": "nolocation.studio", "url": "https://www.instagram.com/nolocation.studio/" },
+  "whatsapp": "",
+  "url": "",
+  "mappa": {
+    "ricerca": "https://www.google.com/maps/search/?api=1&query=Via+Luigi+Cislaghi+26,+Milano",
+    "embed": "https://maps.google.com/maps?q=Via+Luigi+Cislaghi+26,+Milano&t=m&z=15&output=embed&iwloc=near"
+  },
+  "marchi": ["Universal Audio", "Warm Audio", "ADAM Audio", "Midas", "MOTU", "Focusrite", "Klark Teknik", "DBX", "Audio-Technica", "MXL"],
+  "slotFissi": ["10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00"],
+  "sfondo": "onde",
+  "grana": true,
+  "ospiti": { "visibile": true },
+  "suono": { "visibile": true }
+}
